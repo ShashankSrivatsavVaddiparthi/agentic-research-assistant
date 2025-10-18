@@ -1,4 +1,6 @@
 from IPython.display import display, Image
+from dotenv import load_dotenv
+load_dotenv()
 from agents.assistant_agent import assistant_agent
 
 

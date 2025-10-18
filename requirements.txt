@@ -11,3 +11,4 @@ IPython
 sentence-transformers
 bs4
 gradio
+pytest

@@ -1,7 +1,3 @@
-from dotenv import load_dotenv
-import os
-load_dotenv()
-
 import gradio as gr
 from utils.helpers import get_response
 from agents.assistant_agent import assistant_agent
@@ -16,4 +12,5 @@ iface = gr.Interface(
     description="An AI assistant that uses multiple agents to help with research tasks.",
 )
 
-iface.launch()
+if __name__ == "__main__":
+    iface.launch()
