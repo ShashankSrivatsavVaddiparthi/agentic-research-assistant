@@ -11,7 +11,8 @@ def get_response(input_text, agent=assistant_agent):
           }
       ]
   }
-  resp = agent.invoke(input)
+  config = {"configurable": {"thread_id": "123"}}
+  resp = agent.invoke(input, config=config)
   return resp["messages"][-1].content#, resp
 
 def agent_structure(agent):
